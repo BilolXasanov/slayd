@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  body {
+    background: #0f172a;
+    color: white;
+  }
+  
+  .container {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+  }
+  
+  .block {
+    padding: 40px;
+    margin-bottom: 30px;
+    border-radius: 18px;
+    animation: fadeUp 0.8s ease;
+  }
+  
+  /* Turli dizaynlar */
+  .hero {
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    text-align: center;
+  }
+  
+  .hero h1 {
+    font-size: 48px;
+  }
+  
+  .hero p {
+    font-size: 24px;
+    opacity: 0.9;
+  }
+  
+  .blue { background: #2563eb; }
+  .purple { background: #7c3aed; }
+  .green { background: #16a34a; }
+  .orange { background: #ea580c; }
+  .red { background: #dc2626; }
+  .cyan { background: #0891b2; }
+  .dark { background: #020617; }
+  .light {
+    background: #e5e7eb;
+    color: #111827;
+  }
+  
+  .end {
+    background: linear-gradient(135deg, #14b8a6, #22c55e);
+    text-align: center;
+  }
+  
+  /* Matn */
+  h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+  }
+  
+  p, li {
+    font-size: 20px;
+    margin: 6px 0;
+  }
+  
+  ul {
+    padding-left: 20px;
+  }
+  
+  /* Animatsiya */
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(25px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
